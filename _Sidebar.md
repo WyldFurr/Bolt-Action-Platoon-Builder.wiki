@@ -1,0 +1,1 @@
+[Add an Optional Unit to the Platoon](https://github.com/WyldFurr/Bolt-Action-Platoon-Builder/wiki/Adding-a-Unit-to-the-Platoon#adding-an-optional-unit)
