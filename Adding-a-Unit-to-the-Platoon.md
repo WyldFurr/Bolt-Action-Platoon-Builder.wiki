@@ -7,6 +7,10 @@ When the user is viewing the Platoon configuration screen, the user can click th
 
 Next the user is displayed a screen from which the user can select the type of unit they wish to add to the platoon. The types of units available is determined by the Theater selector the user selected when setting up the platoon.
 
+Pressing the cancel button will return the user to the platoon configuration screen without adding the new unit.
+
 ![Home Screen](http://www.wyldfurr.com/app/wiki-setup-5.jpg)
 
 After the user has pressed the button relating to the type of unit they wish to add, the next screen displays each unit in accordance with the number of selection options available to them in accordance with the theatre selector.
+
+Pressing the cancel button will return the user to the previous screen where they may select a different unit type.
