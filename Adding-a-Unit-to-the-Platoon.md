@@ -14,3 +14,5 @@ Pressing the cancel button will return the user to the platoon configuration scr
 After the user has pressed the button relating to the type of unit they wish to add, the next screen displays each unit in accordance with the number of selection options available to them in accordance with the theatre selector.
 
 Pressing the cancel button will return the user to the previous screen where they may select a different unit type.
+
+Clicking the name of the unit, will add the unit to the platoon and send the user into the configutation screen for that unit.
