@@ -10,7 +10,7 @@ The user starts by giving the new platoon a name, and selecting the nationality 
 
 ![Home Screen](http://www.wyldfurr.com/app/wiki-setup-2.jpg)
 
-Next the user must enter a points value for the force, followed by selecting which theater selector the force will use to determine which units are available to the user. Once completed, the user presses the Build button.
+Next the user must enter a points value for the force, followed by selecting which theater selector the force will use to determine which units are available to the user. Once completed, the user presses the "Start Building" button.
 
 # Platoon Creation Step #3
 
