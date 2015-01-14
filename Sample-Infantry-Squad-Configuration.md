@@ -22,6 +22,10 @@ This screen reflects the basic configuration of a Heer Infantry Squad:
 * The entire squad may be mounted upon bicycles for +1pt per man.
 * The squad can be given anti-tank grenades for +2pts per man.
 
-Let us assume the user wants to make the following changes: Add an extra rifleman, give one rifleman a light machine gun, and give the NCO a sub-machine gun.
+Let us assume the user wants to make the following changes: Add an extra rifleman, give one rifleman a light machine gun, and give the NCO a sub-machine gun. With these changes, the screen would end up looking like this:
 
 ![](http://www.wyldfurr.com/app/wiki-step-sample-2.jpg)
+
+But how did the user make these changes? The following diagram displays how each piece functions:
+
+![](http://www.wyldfurr.com/app/wiki-step-sample-3.jpg)
