@@ -4,4 +4,4 @@ Because of the special nature of these teams/squads, they do not use the standar
 
 * [Required Officer team Configuration](https://github.com/WyldFurr/Bolt-Action-Platoon-Builder/wiki/Configuring-Required-Unit:-Officer)
 
-* Required Infantry Squad Configuration
+* [Required Infantry Squad Configuration](https://github.com/WyldFurr/Bolt-Action-Platoon-Builder/wiki/Configuring-Required-Unit:-Infantry-Team)
