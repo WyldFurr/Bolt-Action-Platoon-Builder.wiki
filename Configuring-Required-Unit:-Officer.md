@@ -13,3 +13,5 @@ For example: Clicking the Add Second Lieutenant button will add the Second Lieut
 The added Officer will be added with the lowest value moral set as the default for the officer. To change the experience rating, the user simply toggles to a different rating (inexperienced, normal, or veteran).
 
 The player may also add extra rifleman to the officer team. This is done by clicking on the Add Rifleman button. The user may add as many extra rifleman as the officer team allocation permits. For example, the officer team for the German Army List permits adding two extra Riflemen. Once the maximum number of rifleman have been added, the button to add extra rifleman will no longer be displayed.
+
+![](http://www.wyldfurr.com/app/wiki-step-officer3.jpg)
