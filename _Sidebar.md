@@ -1,0 +1,1 @@
+[Home](https://github.com/WyldFurr/Bolt-Action-Platoon-Builder/wiki)
