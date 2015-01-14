@@ -6,4 +6,4 @@
 
 [Required Units](https://github.com/WyldFurr/Bolt-Action-Platoon-Builder/wiki/Required-Squads)
 * [Officer](https://github.com/WyldFurr/Bolt-Action-Platoon-Builder/wiki/Configuring-Required-Unit:-Officer)
-* Infantry Squads
+* [Infantry Squads](https://github.com/WyldFurr/Bolt-Action-Platoon-Builder/wiki/Configuring-Required-Unit:-Infantry-Team)
