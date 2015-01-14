@@ -23,3 +23,5 @@ This screen reflects the basic configuration of a Heer Infantry Squad:
 * The squad can be given anti-tank greandes for +2pts per man.
 
 The user could add extra Riflemen to the squad
+
+![](http://www.wyldfurr.com/app/wiki-step-sample-2.jpg)
