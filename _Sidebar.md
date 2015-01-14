@@ -1,3 +1,5 @@
 [Home](https://github.com/WyldFurr/Bolt-Action-Platoon-Builder/wiki)
 
 [Starting a Platoon](https://github.com/WyldFurr/Bolt-Action-Platoon-Builder/wiki/Setting-up-a-platoon)
+
+[Adding a Squad to a Platoon](https://github.com/WyldFurr/Bolt-Action-Platoon-Builder/wiki/Adding-a-Unit-to-the-Platoon)
