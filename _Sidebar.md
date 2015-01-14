@@ -3,3 +3,7 @@
 [Starting a Platoon](https://github.com/WyldFurr/Bolt-Action-Platoon-Builder/wiki/Setting-up-a-platoon)
 
 [Adding a Squad to a Platoon](https://github.com/WyldFurr/Bolt-Action-Platoon-Builder/wiki/Adding-a-Unit-to-the-Platoon)
+
+[Required Units](https://github.com/WyldFurr/Bolt-Action-Platoon-Builder/wiki/Required-Squads)
+* Officer
+* Infantry Squads
