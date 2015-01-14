@@ -1,0 +1,1 @@
+There are many different types of team/squad that can be added to a platoon, all of these teams use a similar interface to configure the squad. The following is an example of how to configure a basic infantry squad.
