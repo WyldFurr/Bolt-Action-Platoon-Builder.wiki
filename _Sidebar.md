@@ -4,6 +4,6 @@
 
 [Adding a Squad to a Platoon](https://github.com/WyldFurr/Bolt-Action-Platoon-Builder/wiki/Adding-a-Unit-to-the-Platoon)
 
-[Required Units](https://github.com/WyldFurr/Bolt-Action-Platoon-Builder/wiki/Required-Squads)
+[Required Teams/Squads](https://github.com/WyldFurr/Bolt-Action-Platoon-Builder/wiki/Required-Squads)
 * [Officer](https://github.com/WyldFurr/Bolt-Action-Platoon-Builder/wiki/Configuring-Required-Unit:-Officer)
 * [Infantry Squads](https://github.com/WyldFurr/Bolt-Action-Platoon-Builder/wiki/Configuring-Required-Unit:-Infantry-Team)
