@@ -17,11 +17,11 @@ This screen reflects the basic configuration of a Heer Infantry Squad:
 **Options:**
 
 * Add up to 5 additional men with rifles at +10pts each.
-* The NCO can have a submachine gun for +3pts.
+* The NCO can have a sub-machine gun for +3pts.
 * Up to 1 man can have a light machine gun for +20pts (another man becomes the loader).
 * The entire squad may be mounted upon bicycles for +1pt per man.
-* The squad can be given anti-tank greandes for +2pts per man.
+* The squad can be given anti-tank grenades for +2pts per man.
 
-The user could add extra Riflemen to the squad
+Let us assume the user wants to make the following changes: Add an extra rifleman, give one rifleman a light machine gun, and give the NCO a sub-machine gun.
 
 ![](http://www.wyldfurr.com/app/wiki-step-sample-2.jpg)
