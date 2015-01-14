@@ -2,3 +2,7 @@ There are many different types of team/squad that can be added to a platoon, all
 
 First up, the user must add the squad to their platoon. This is done by clicking on the "add an Optional Unit" button on the platoon configuration screen.
 
+![Home Screen](http://www.wyldfurr.com/app/wiki-setup-3.jpg)
+
+Next the user is displayed the 
+
