@@ -15,3 +15,9 @@ The added Officer will be added with the lowest value moral set as the default f
 The player may also add extra rifleman to the officer team. This is done by clicking on the Add Rifleman button. The user may add as many extra rifleman as the officer team allocation permits. For example, the officer team for the German Army List permits adding two extra Riflemen. Once the maximum number of rifleman have been added, the button to add extra rifleman will no longer be displayed.
 
 ![](http://www.wyldfurr.com/app/wiki-step-officer3.jpg)
+
+To remove a slot, the user simply clicks on the minus symbol to remove the item.
+
+Once the player is happy with how they have configured the team, the user clicks on the Accept button to save the team configuration and return to the Platoon configuration screen.
+
+Clicking on the Cancel button will discard all changes and return the user to the Platoon Configuration screen.
